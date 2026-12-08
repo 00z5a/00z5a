@@ -240,16 +240,27 @@
 <summary><img src="assets/papers-label.svg" height="30" alt="Papers"></summary>
 
 <ul>
+<li><a href="https://www.alphaxiv.org/abs/2612.fastmuon"><b>FastMuon</b></a>: Fast and exact distributed Muon with communication awareness.</li>
 <li><a href="https://www.alphaxiv.org/abs/2612.flashns"><b>FlashNS</b></a>: Faster high-order PINN training on GPUs with contracted derivative states.</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.tailplace"><b>TailPlace</b></a>: Where should the coarse tail of a GPU multigrid cycle run?</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.reentry"><b>ReentryKV</b></a>: When does preemption make a server unstable below capacity?</li>
 <li><a href="https://arxiv.org/abs/2612.05388"><b>FlashM2L</b></a>: FP64 tensor-core multipole-to-local operator for the black-box fast multipole method.</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.host"><b>HostHalf</b></a>: Idle cores and the host half of a GPU step.</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.steptax"><b>StepTax</b></a>: Is another fused kernel still worth building for small-batch speculative MoE decoding?</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.shuffletc"><b>ShuffleTC</b></a>: Can FP64 tensor cores beat the FP64 vector peak in spectral-element tensor contractions?</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.flashindex"><b>FlashIndex</b></a>: When does fusing top-k selection into the sparse-attention indexer pay off?</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.flashdelta"><b>FlashDelta</b></a>: Forward and backward GPU kernels for delta-rule recurrences with per-channel decay.</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.bf16floor"><b>What Sets the Floor Between Two BF16 Inference Runs?</b></a></li>
+<li><a href="https://www.alphaxiv.org/abs/2612.packed-attn"><b>Does Packed-Document Attention in cuDNN Still Collapse?</b></a> A pre-registered re-test of two published cuDNN defects.</li>
+<li><a href="https://www.alphaxiv.org/abs/2612.gpu-remeasurement"><b>Does a Published GPU Throughput Gap Survive Re-Measurement, and Which Peak Should It Be Measured Against?</b></a></li>
 <li><a href="https://arxiv.org/abs/2611.12634"><b>Predicting Quantization Mismatch</b></a>: How far second-order linear response predicts it; pre-registered measurements on five LLMs.</li>
+<li><a href="https://arxiv.org/abs/2610.34427"><b>ScaleRLT</b></a>: Exact log-probabilities and fast deferred rollouts for RL on looped transformers.</li>
 <li><a href="https://arxiv.org/abs/2611.05150"><b>ExactLoop</b></a>: What sets the serving speed of looped language models.</li>
 <li><a href="https://arxiv.org/abs/2610.41825"><b>Where KV-Cache Error Lives</b></a>: Where KV-cache error lives in looped language models.</li>
 <li><a href="https://arxiv.org/abs/2610.34436"><b>RIPE</b></a>: A negative result on windowed deepest-plane KV caching.</li>
-<li><a href="https://arxiv.org/abs/2610.34427"><b>ScaleRLT</b></a>: Exact log-probabilities and fast deferred rollouts for RL on looped transformers.</li>
-<li><a href="https://arxiv.org/abs/2612.02058"><b>Refresh or Reweight?</b></a>: Two kinds of training-inference mismatch in LLM reinforcement learning.</li>
-<li><a href="https://arxiv.org/abs/2611.34492"><b>FlyingStart</b></a>: Learned cross-token warm starts for fixed-point decoding in recurrent-depth LMs.</li>
 <li><a href="https://arxiv.org/abs/2611.30205"><b>PackLoop</b></a>: Row-packed self-speculative decoding for looped language models under concurrency.</li>
+<li><a href="https://arxiv.org/abs/2611.34492"><b>FlyingStart</b></a>: Learned cross-token warm starts for fixed-point decoding in recurrent-depth LMs.</li>
+<li><a href="https://arxiv.org/abs/2612.02058"><b>Refresh or Reweight?</b></a>: Two kinds of training-inference mismatch in LLM reinforcement learning.</li>
 <li><a href="https://arxiv.org/abs/2610.28620"><b>Weight Placement Is Not Enough</b></a>: Multi-node CPU decoding of ternary LLMs.</li>
 <li><a href="https://arxiv.org/abs/2612.02142"><b>Late Activation</b></a>: A better reward-diversity trade-off for RL-tuned flow models.</li>
 </ul>
