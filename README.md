@@ -1,16 +1,15 @@
-<p align="center">
-  <img src="assets/home-mienmienmao-hearts-0_7x.svg" width="960" alt="/0z5a — a pixel startup command with a blinking cursor. White and baby-blue desktop with projects, open source, a toolbox and an animated cyber sleepy cat." />
+<!-- about: generated, see assets/about. Lettering: Monocraft by Idrees Hassan and Fusion Pixel Font by TakWolf (SIL OFL 1.1) -->
+<p>
+<a href="https://dezhen.lu/"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/hero-m.svg"><img src="assets/about/hero.svg" width="100%" align="top" alt="0z5a, 天使向量機. Machines of loving grace. An angel studying aesthetics, linguistics and theology. Building AI infrastructure: communication, kernels and scheduling. Pixel art: Hikari (Zero) from Arcaea leaning on the window."></picture></a>
+<a href="https://uni-tuebingen.de/en/"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/aff1-m.svg"><img src="assets/about/aff1.svg" width="34.2789%" align="top" alt="University of Tübingen"></picture></a><a href="https://uccl-project.github.io/"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/aff2-m.svg"><img src="assets/about/aff2.svg" width="22.2222%" align="top" alt="uccl-project"></picture></a><a href="https://github.com/Supercomputing-System-AI-Lab"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/aff3-m.svg"><img src="assets/about/aff3.svg" width="43.4988%" align="top" alt="Supercomputing System AI Lab"></picture></a>
+<a href="https://dezhen.lu/cv/en"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/link-cv-m.svg"><img src="assets/about/link-cv.svg" width="13.4751%" align="top" alt="CV"></picture></a><a href="https://scholar.google.com/citations?user=cRJGIrEAAAAJ"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/link-scholar-m.svg"><img src="assets/about/link-scholar.svg" width="17.2576%" align="top" alt="Scholar"></picture></a><a href="https://openreview.net/profile?id=~Dezhen_Lu1"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/link-openreview-m.svg"><img src="assets/about/link-openreview.svg" width="23.877%" align="top" alt="OpenReview"></picture></a><a href="https://orcid.org/0009-0005-0068-5315"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/link-orcid-m.svg"><img src="assets/about/link-orcid.svg" width="15.6028%" align="top" alt="ORCID"></picture></a><a href="https://x.com/0z5aa"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/link-x-m.svg"><img src="assets/about/link-x.svg" width="11.8203%" align="top" alt="X"></picture></a><a href="https://dezhen.lu/#all-friends"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/link-friends-m.svg"><img src="assets/about/link-friends.svg" width="17.9669%" align="top" alt="Friends"></picture></a>
+<a href="https://dezhen.lu/pgp.asc"><picture><source media="(max-width: 540px), (min-width: 768px) and (max-width: 1060px)" srcset="assets/about/pgp-m.svg"><img src="assets/about/pgp.svg" width="100%" align="top" alt="PGP DA33 D8B6 FA5C 9B5B A672 937D 6C61 2EC7 C4EC 66B3"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://dezhen.lu/">dezhen.lu</a> ·
-  <a href="https://scholar.google.com/citations?user=cRJGIrEAAAAJ">Google Scholar</a> ·
-  <a href="https://orcid.org/0009-0005-0068-5315">ORCID</a> ·
-  <a href="https://openreview.net/profile?id=~Dezhen_Lu1">OpenReview</a>
-</p>
+<p align="right"><sub>Hikari (Zero) is from <a href="https://arcaea.lowiro.com/">Arcaea</a> © lowiro, character illustration by シエラ. Unofficial fan art.</sub></p>
 
 <details>
-<summary><img src="assets/projects-label.svg" height="30" alt="All open-source projects"></summary>
+<summary><picture><source media="(max-width: 374px)" srcset="assets/about/projects-260.svg"><source media="(max-width: 389px)" srcset="assets/about/projects-276.svg"><source media="(max-width: 411px)" srcset="assets/about/projects-292.svg"><source media="(max-width: 429px)" srcset="assets/about/projects-314.svg"><source media="(max-width: 480px)" srcset="assets/about/projects-332.svg"><source media="(max-width: 540px)" srcset="assets/about/projects-382.svg"><source media="(max-width: 767px)" srcset="assets/about/projects-442.svg"><source media="(max-width: 1060px)" srcset="assets/about/projects-382.svg"><source media="(max-width: 1199px)" srcset="assets/about/projects-610.svg"><source media="(max-width: 1279px)" srcset="assets/about/projects-750.svg"><img src="assets/about/projects-830.svg" align="top" alt="Open source. 207 projects with merged commits."></picture></summary>
 
 <p>207 projects with merged commits. Each name links to one of them.</p>
 <p><b>Inference and training</b><br>
@@ -237,7 +236,7 @@
 </details>
 
 <details>
-<summary><img src="assets/papers-label.svg" height="30" alt="Papers"></summary>
+<summary><picture><source media="(max-width: 374px)" srcset="assets/about/papers-260.svg"><source media="(max-width: 389px)" srcset="assets/about/papers-276.svg"><source media="(max-width: 411px)" srcset="assets/about/papers-292.svg"><source media="(max-width: 429px)" srcset="assets/about/papers-314.svg"><source media="(max-width: 480px)" srcset="assets/about/papers-332.svg"><source media="(max-width: 540px)" srcset="assets/about/papers-382.svg"><source media="(max-width: 767px)" srcset="assets/about/papers-442.svg"><source media="(max-width: 1060px)" srcset="assets/about/papers-382.svg"><source media="(max-width: 1199px)" srcset="assets/about/papers-610.svg"><source media="(max-width: 1279px)" srcset="assets/about/papers-750.svg"><img src="assets/about/papers-830.svg" align="top" alt="Papers. 23 papers."></picture></summary>
 
 <ul>
 <li><a href="https://www.alphaxiv.org/abs/2612.fastmuon"><b>FastMuon</b></a>: Fast and exact distributed Muon with communication awareness.</li>
